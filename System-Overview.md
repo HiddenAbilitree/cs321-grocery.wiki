@@ -1,1 +1,2 @@
 The System overview is as shown the picture
+<img width="1022" height="557" alt="image" src="https://github.com/user-attachments/assets/74b6a637-a9ad-429d-b85c-687a3bd33d2f" />
