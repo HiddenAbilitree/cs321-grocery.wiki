@@ -5,4 +5,4 @@ Before (without feature): Sometimes I keep a list of my own that I send to my ro
 After (with feature): The app solves both communication issues because it syncs my changes to the authoritative list and only requires my roommate to check the list once, which is when they are actually going shopping.
 
 Storyboard:
-<img width="1778" height="588" alt="image" src="https://github.com/user-attachments/assets/dfdca829-7597-464b-91dc-407747c9aa68" />
+<img alt="image" src="https://github.com/user-attachments/assets/dfdca829-7597-464b-91dc-407747c9aa68" />
