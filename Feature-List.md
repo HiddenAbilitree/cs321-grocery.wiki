@@ -3,9 +3,12 @@ Features:
 1. Share/access list: 
 
 Description: Allow other users to share and access lists.
+
 Target-User: Users who wish to give other people (family members, friends, roommates, etc.) access to their grocery list.
 User-System interactions: The user can enter a phone number or email of someone they want to share the list too. Additionally, the user can also share this list via an access link.
+
 System Interface Behaviors: A messaging system/server that allows for text messages and emails to be sent to users. Shared links should also be enabled as “public” so other users can view the grocery list.
+
 Value to Customer: Easy way to share, provide, and access a synchronous updating list without the need of redistribution if changes are made. 
 
 2. Create list:
