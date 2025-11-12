@@ -9,4 +9,4 @@ Link: [Feature](https://github.com/HiddenAbilitree/cs321-grocery/issues/3)
 
 
 # Class diagram
-<img width="2929" height="1505" alt="image" src="https://github.com/user-attachments/assets/562bff0f-9fb8-4138-90a6-96b4e4cea2c1" />
+<img alt="image" src="https://github.com/user-attachments/assets/562bff0f-9fb8-4138-90a6-96b4e4cea2c1" />
