@@ -3,5 +3,9 @@ The System overview is as shown the picture
 
 We have placed the overview in the wiki as the GTA stated, and fixed some of the issues.
 
-# Use case
+# Use case Diagram for the Feature
 Link: [Feature](https://github.com/HiddenAbilitree/cs321-grocery/issues/3)
+<img width="1939" height="579" alt="image" src="https://github.com/user-attachments/assets/a8e7c41c-1bff-48e4-b1fa-de6f9ac97daa" />
+
+
+# Class diagram
