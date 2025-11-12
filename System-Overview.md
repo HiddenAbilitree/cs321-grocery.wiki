@@ -3,4 +3,5 @@ The System overview is as shown the picture
 
 We have placed the overview in the wiki as the GTA stated, and fixed some of the issues.
 
-# new section
+# Use case
+Link: [Feature](https://github.com/HiddenAbilitree/cs321-grocery/issues/3)
